@@ -1,0 +1,1 @@
+window.GASTRO={status:"pending",stations:[],clips:[],downloads:[]};
